@@ -80,3 +80,5 @@ fixed
 // Ignore warnings about System.import in Angular
 { test: /[\/\\]@angular[\/\\].+\.js$/, parser: { system: true } },
 ```
+
+![WARNING in asset size limit: The following asset(s) exceed the recommended size limit](https://res.cloudinary.com/haydentrand/image/upload/v1531625790/Github/angular6-starter/warnning2.png)
