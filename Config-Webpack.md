@@ -93,3 +93,18 @@ performance: {
    maxAssetSize: 512000
 },
 ```
+
+Mode warnning:
+
+```
+WARNING in configuration
+The 'mode' option has not been set, webpack will fallback to 'production' for this value. Set 'mode' option to 'development' or 'production' to enable defaults for each environment.
+You can also set it to 'none' to disable any default behavior. Learn more: https://webpack.js.org/concepts/mode/
+```
+
+fixed:
+
+```
+"dev": "webpack --mode=development",
+"prod": "webpack --mode=production"
+```
