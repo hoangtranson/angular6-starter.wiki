@@ -72,4 +72,4 @@ module: {
 
 And got some warning after config
 
-![warning after config webpack to angular6](https://res.cloudinary.com/haydentrand/image/upload/v1531624461/Github/angular6-starter/er1.png)
+![warning after config webpack to angular6](https://res.cloudinary.com/haydentrand/image/upload/v1531625031/Github/angular6-starter/warnning1.png)
