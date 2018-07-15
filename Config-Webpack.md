@@ -73,3 +73,10 @@ module: {
 And got some warning after config
 
 ![warning after config webpack to angular6](https://res.cloudinary.com/haydentrand/image/upload/v1531625031/Github/angular6-starter/warnning1.png)
+
+fixed
+
+```
+// Ignore warnings about System.import in Angular
+{ test: /[\/\\]@angular[\/\\].+\.js$/, parser: { system: true } },
+```
