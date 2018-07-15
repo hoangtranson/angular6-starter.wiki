@@ -82,3 +82,14 @@ fixed
 ```
 
 ![WARNING in asset size limit: The following asset(s) exceed the recommended size limit](https://res.cloudinary.com/haydentrand/image/upload/v1531625790/Github/angular6-starter/warnning2.png)
+
+ref: https://webpack.js.org/configuration/performance/#performance-maxentrypointsize
+
+fixed:
+
+```
+performance: {
+   maxEntrypointSize: 512000,
+   maxAssetSize: 512000
+},
+```
